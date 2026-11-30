@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-29T23:42:19.256569+00:00",
+  "ultima_actualizacion": "2026-11-30T06:07:35.057486+00:00",
   "total_productos": 50,
   "productos": [
     {
@@ -800,7 +800,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia suavemente y ayuda a reducir el exceso de grasa de la piel con imperfecciones.",
       "cuando": "Mañana y noche; masajear sobre piel húmeda y enjuagar.",
-      "precio": 13815,
+      "precio": 12560,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw1f02228a/images/products/85654/85654.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -873,7 +873,7 @@
       "textura": "Ligero",
       "beneficio": "Aporta hidratación y ayuda a suavizar la apariencia de arrugas.",
       "cuando": "Mañana y/o noche antes de la crema hidratante.",
-      "precio": 26322,
+      "precio": 23930,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw7379421c/images/products/91617/91617.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
