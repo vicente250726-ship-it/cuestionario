@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-01T01:01:10.079149+00:00",
+  "ultima_actualizacion": "2026-12-02T01:11:31.949516+00:00",
   "total_productos": 50,
   "productos": [
     {
@@ -47,7 +47,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia impurezas y exceso de grasa en piel con tendencia a imperfecciones.",
       "cuando": "Mañana y noche; masajear sobre piel húmeda y enjuagar.",
-      "precio": 12550,
+      "precio": 25099,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwc48dfdac/images/products/77546/77546.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -71,7 +71,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a reducir imperfecciones, marcas persistentes y apariencia de poros mediante exfoliación.",
       "cuando": "Por la noche, sobre piel seca; no combinar con otros exfoliantes. Fotoprotección de día.",
-      "precio": 24007,
+      "precio": 43649,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw4ba8c0f5/images/products/89156/89156.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -95,7 +95,7 @@
       "textura": "Ligero",
       "beneficio": "Suaviza la apariencia de arrugas y ayuda a mejorar el tono irregular.",
       "cuando": "Por la noche, antes de la crema; introducir gradualmente según tolerancia. Fotoprotección de día.",
-      "precio": 22350,
+      "precio": 44699,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw0fc73483/images/products/87901/87901.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -120,7 +120,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y calma molestias de la piel sensible con una textura fluida.",
       "cuando": "Mañana y/o noche, después de la limpieza.",
-      "precio": 13800,
+      "precio": 27599,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw48f71c6e/images/products/90165/90165.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -146,7 +146,7 @@
       "textura": "Cremoso",
       "beneficio": "Hidrata y aporta confort a la piel sensible con necesidad de nutrición.",
       "cuando": "Mañana y/o noche, después de la limpieza.",
-      "precio": 16559,
+      "precio": 27599,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwebf05eda/images/products/90167/90167.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -196,7 +196,7 @@
       "textura": "Cremoso",
       "beneficio": "Bálsamo que calma zonas secas o irritadas y ayuda a reparar la barrera cutánea.",
       "cuando": "Sobre piel limpia y seca, en zonas que lo necesiten. No aplicar sobre heridas abiertas.",
-      "precio": 7523,
+      "precio": 12539,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw924f64c5/images/products/91276/91276.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -221,7 +221,7 @@
       "textura": "Ligero",
       "beneficio": "Cuidado antiimperfecciones que ayuda a reducir granos, puntos negros y marcas.",
       "cuando": "Mañana y/o noche sobre piel limpia; complementar con fotoprotección durante el día.",
-      "precio": 21250,
+      "precio": 29109,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw8208bbb1/images/products/92436/92436.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -244,7 +244,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a atenuar manchas y mejorar la uniformidad del tono.",
       "cuando": "Mañana y/o noche, antes de la crema; finalizar con protector solar de día.",
-      "precio": 22000,
+      "precio": 44149,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw6805236d/images/products/93071/93071.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -269,7 +269,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y ayuda a suavizar la apariencia de líneas y arrugas.",
       "cuando": "Mañana y noche, antes de la hidratante; protector solar de día.",
-      "precio": 22545,
+      "precio": 45089,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw339b5d0f/images/products/96383/96383.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -293,7 +293,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia el exceso de grasa e impurezas sin descuidar la barrera cutánea.",
       "cuando": "Mañana y noche; masajear sobre piel húmeda y enjuagar.",
-      "precio": 10035,
+      "precio": 20069,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw12cd04bb/images/products/85388/85388.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -319,7 +319,7 @@
       "textura": "Cremoso",
       "beneficio": "Limpia suavemente la piel normal a seca y ayuda a conservar su hidratación.",
       "cuando": "Mañana y noche; aplicar sobre piel húmeda y enjuagar suavemente.",
-      "precio": 13045,
+      "precio": 20069,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwff64a2b4/images/products/85390/85390.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -344,7 +344,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia con una fórmula en aceite espumoso que respeta la hidratación de la piel.",
       "cuando": "Mañana y/o noche; masajear sobre piel húmeda y enjuagar.",
-      "precio": 15159,
+      "precio": 19149,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwc3ad6cd0/images/products/90195/90195.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -391,7 +391,7 @@
       "textura": "Ligero",
       "beneficio": "Gel de tratamiento hidratante y exfoliante que ayuda a reducir imperfecciones y puntos negros.",
       "cuando": "Preferentemente de noche; comenzar con aplicaciones espaciadas según tolerancia. Protector solar de día.",
-      "precio": 17607,
+      "precio": 17839,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwc14ce207/images/products/91607/91607.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -416,7 +416,7 @@
       "textura": "Ligero",
       "beneficio": "Loción facial nocturna que hidrata y ayuda a mantener la barrera cutánea.",
       "cuando": "Por la noche, tras limpiar el rostro y aplicar el sérum si corresponde.",
-      "precio": 14599,
+      "precio": 18249,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwb312e586/images/products/85413/85413.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -440,7 +440,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata la piel mixta a grasa y ayuda a controlar el brillo con acabado mate.",
       "cuando": "Mañana y noche; durante el día, completar con protector solar.",
-      "precio": 12193,
+      "precio": 18759,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw38b7932e/images/products/93710/93710.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -464,7 +464,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a suavizar la textura y la apariencia de marcas posteriores a imperfecciones.",
       "cuando": "Por la noche; introducir gradualmente según tolerancia. Usar protector solar de día.",
-      "precio": 14291,
+      "precio": 19119,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwdd539ab3/images/products/92281/92281.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -513,7 +513,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a disminuir manchas oscuras y aporta hidratación para un tono más uniforme.",
       "cuando": "Mañana y noche, antes de la crema; máximo cuatro aplicaciones diarias de productos con Thiamidol en total.",
-      "precio": 25954,
+      "precio": 37751,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw47497bd9/images/products/86727/86727.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -536,7 +536,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a reducir manchas con una textura ultraligera de rápida absorción.",
       "cuando": "Mañana y/o noche; máximo cuatro aplicaciones diarias de productos con Thiamidol en total. Protector solar de día.",
-      "precio": 26410,
+      "precio": 38919,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwdd305d01/images/products/90889/90889.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -559,7 +559,7 @@
       "textura": "Cremoso",
       "beneficio": "Crema nocturna que ayuda a atenuar manchas y favorece el confort de la piel.",
       "cuando": "Una vez por la noche; máximo cuatro aplicaciones diarias de productos con Thiamidol en total.",
-      "precio": 29098,
+      "precio": 33255,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw453841ed/images/products/86728/86728.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -584,7 +584,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y calma la sensación de incomodidad de la piel sensible con textura fluida.",
       "cuando": "Mañana y noche, después de la limpieza.",
-      "precio": 28989,
+      "precio": 23191,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw9d112643/images/products/78650/78650.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -608,7 +608,7 @@
       "textura": "Ligero",
       "beneficio": "Elimina impurezas y maquillaje ligero con una limpieza suave.",
       "cuando": "Mañana y noche; aplicar sobre piel húmeda y enjuagar.",
-      "precio": 19459,
+      "precio": 15719,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw376a63d3/images/products/91954/91954.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -632,7 +632,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a mejorar la apariencia de arrugas y aporta hidratación.",
       "cuando": "Mañana y noche antes de la hidratante; complementar con protector solar de día.",
-      "precio": 30799,
+      "precio": 41990,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw8dbdd353/images/products/93545/93545.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -656,7 +656,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a controlar el exceso de brillo y deja un acabado mate en piel grasa.",
       "cuando": "Mañana y noche sobre piel limpia; finalizar con protector solar durante el día.",
-      "precio": 19189,
+      "precio": 20199,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw6f212201/images/products/96688/96688.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -800,7 +800,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia suavemente y ayuda a reducir el exceso de grasa de la piel con imperfecciones.",
       "cuando": "Mañana y noche; masajear sobre piel húmeda y enjuagar.",
-      "precio": 12560,
+      "precio": 16327,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw1f02228a/images/products/85654/85654.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -825,7 +825,7 @@
       "textura": "Cremoso",
       "beneficio": "Hidrata y calma la sensación de malestar de la piel sensible o reactiva.",
       "cuando": "Mañana y noche sobre rostro y cuello limpios.",
-      "precio": 14723,
+      "precio": 26769,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwd7bcb959/images/products/89867/89867.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -849,7 +849,7 @@
       "textura": "Cremoso",
       "beneficio": "Bálsamo nutritivo que aporta confort y calma la piel seca y sensible.",
       "cuando": "Mañana y noche sobre rostro y cuello limpios.",
-      "precio": 27029,
+      "precio": 27349,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw0620d788/images/products/89869/89869.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -873,7 +873,7 @@
       "textura": "Ligero",
       "beneficio": "Aporta hidratación y ayuda a suavizar la apariencia de arrugas.",
       "cuando": "Mañana y/o noche antes de la crema hidratante.",
-      "precio": 23930,
+      "precio": 26702,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw7379421c/images/products/91617/91617.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -896,7 +896,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a disminuir la apariencia de rojeces y la sensación de incomodidad.",
       "cuando": "Mañana y noche después de la limpieza suave.",
-      "precio": 34299,
+      "precio": 34749,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwb70022d7/images/products/93134/93134.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -921,7 +921,7 @@
       "textura": "Cremoso",
       "beneficio": "Limpia de forma suave la piel normal a seca sin dejar sensación de resequedad.",
       "cuando": "Mañana y/o noche; con agua, enjuagar, o sin agua, retirar el exceso según el envase.",
-      "precio": 20575,
+      "precio": 20844,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwa30c7796/images/products/46716/46716.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -967,7 +967,7 @@
       "textura": "Ligero",
       "beneficio": "Espuma de limpieza suave para piel sensible con tendencia al enrojecimiento.",
       "cuando": "Mañana y noche sobre piel húmeda; masajear suavemente y enjuagar.",
-      "precio": 15834,
+      "precio": 15949,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwf6825987/images/products/91278/91278.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1016,7 +1016,7 @@
       "textura": "Cremoso",
       "beneficio": "Hidrata y aporta protección solar FPS 50 a la piel normal a seca.",
       "cuando": "Por la mañana; reaplicar cada dos horas durante la exposición solar y después de sudar o secarse.",
-      "precio": 14640,
+      "precio": 14822,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw224613b3/images/products/75459/75459.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1062,7 +1062,7 @@
       "textura": "Ligero",
       "beneficio": "Limpia impurezas y exceso de grasa respetando el confort de la piel.",
       "cuando": "Mañana y noche sobre rostro húmedo; masajear y enjuagar.",
-      "precio": 21799,
+      "precio": 27249,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwde861219/images/products/90911/90911.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1087,7 +1087,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y matifica, ayudando a mejorar la apariencia de los poros.",
       "cuando": "Mañana y/o noche sobre piel limpia.",
-      "precio": 21783,
+      "precio": 27229,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwfac8cdd7/images/products/87532/87532.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1112,7 +1112,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y calma molestias de la piel sensible con una textura ligera.",
       "cuando": "Mañana y noche después de la limpieza suave.",
-      "precio": 25223,
+      "precio": 31529,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw91512ee3/images/products/89695/89695.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1137,7 +1137,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y ayuda a reforzar la barrera de la piel con sensación de incomodidad.",
       "cuando": "Mañana y noche, antes de la crema hidratante.",
-      "precio": 34399,
+      "precio": 42999,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwa11a33dc/images/products/89542/89542.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1162,7 +1162,7 @@
       "textura": "Ligero",
       "beneficio": "Aporta hidratación y ayuda a fortalecer la barrera cutánea con una textura ligera.",
       "cuando": "Mañana y/o noche sobre piel limpia, antes de la crema.",
-      "precio": 20477,
+      "precio": 34129,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw3297d2a9/images/products/83549/83549.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1211,7 +1211,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a mejorar la apariencia de manchas y arrugas para un tono más uniforme.",
       "cuando": "Mañana y/o noche antes de la crema; usar protector solar durante el día.",
-      "precio": 36167,
+      "precio": 36479,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwbd675a72/images/products/90446/90446.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     }
