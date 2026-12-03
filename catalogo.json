@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-02T01:11:31.949516+00:00",
+  "ultima_actualizacion": "2026-12-03T06:13:45.910449+00:00",
   "total_productos": 50,
   "productos": [
     {
@@ -440,7 +440,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata la piel mixta a grasa y ayuda a controlar el brillo con acabado mate.",
       "cuando": "Mañana y noche; durante el día, completar con protector solar.",
-      "precio": 18759,
+      "precio": 18549,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw38b7932e/images/products/93710/93710.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -489,7 +489,7 @@
       "textura": "Ligero",
       "beneficio": "Aporta hidratación y ayuda a mantener la barrera cutánea en piel normal a seca.",
       "cuando": "Mañana y/o noche sobre piel limpia, antes de la crema hidratante.",
-      "precio": 16399,
+      "precio": 16239,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwf715a1cc/images/products/92707/92707.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -704,7 +704,7 @@
       "textura": "Cremoso",
       "beneficio": "Hidrata y proporciona confort a la piel sensible, ayudando a mantener su barrera.",
       "cuando": "Mañana y/o noche tras la limpieza y el sérum si corresponde.",
-      "precio": 23723,
+      "precio": 23429,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw86162bca/images/products/91923/91923.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -728,7 +728,7 @@
       "textura": "Cremoso",
       "beneficio": "Hidrata y nutre la piel normal a seca, ayudando a recuperar su confort.",
       "cuando": "Mañana y noche, después de la limpieza y el sérum si corresponde.",
-      "precio": 40229,
+      "precio": 39949,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw51aa59be/images/products/91924/91924.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -991,7 +991,7 @@
       "textura": "Ligero",
       "beneficio": "Fluido hidratante con protección solar FPS 50+ para completar la rutina de día.",
       "cuando": "Por la mañana antes de la exposición solar; reaplicar con frecuencia y tras sudar o secarse.",
-      "precio": 27031,
+      "precio": 26759,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw05db28d4/images/products/93336/93336.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -1137,7 +1137,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y ayuda a reforzar la barrera de la piel con sensación de incomodidad.",
       "cuando": "Mañana y noche, antes de la crema hidratante.",
-      "precio": 42999,
+      "precio": 42599,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dwa11a33dc/images/products/89542/89542.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
