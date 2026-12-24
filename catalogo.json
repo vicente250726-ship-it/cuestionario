@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-23T22:34:48.496349+00:00",
+  "ultima_actualizacion": "2026-12-24T04:52:29.051530+00:00",
   "total_productos": 50,
   "productos": [
     {
@@ -71,7 +71,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a reducir imperfecciones, marcas persistentes y apariencia de poros mediante exfoliación.",
       "cuando": "Por la noche, sobre piel seca; no combinar con otros exfoliantes. Fotoprotección de día.",
-      "precio": 30554,
+      "precio": 43649,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw4ba8c0f5/images/products/89156/89156.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -95,7 +95,7 @@
       "textura": "Ligero",
       "beneficio": "Suaviza la apariencia de arrugas y ayuda a mejorar el tono irregular.",
       "cuando": "Por la noche, antes de la crema; introducir gradualmente según tolerancia. Fotoprotección de día.",
-      "precio": 31289,
+      "precio": 44699,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw0fc73483/images/products/87901/87901.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -244,7 +244,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a atenuar manchas y mejorar la uniformidad del tono.",
       "cuando": "Mañana y/o noche, antes de la crema; finalizar con protector solar de día.",
-      "precio": 30904,
+      "precio": 44149,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw6805236d/images/products/93071/93071.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -269,7 +269,7 @@
       "textura": "Ligero",
       "beneficio": "Hidrata y ayuda a suavizar la apariencia de líneas y arrugas.",
       "cuando": "Mañana y noche, antes de la hidratante; protector solar de día.",
-      "precio": 31562,
+      "precio": 45089,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw339b5d0f/images/products/96383/96383.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
@@ -632,7 +632,7 @@
       "textura": "Ligero",
       "beneficio": "Ayuda a mejorar la apariencia de arrugas y aporta hidratación.",
       "cuando": "Mañana y noche antes de la hidratante; complementar con protector solar de día.",
-      "precio": 33599,
+      "precio": 39199,
       "imagen": "https://www.farmaciasahumada.cl/dw/image/v2/BJVH_PRD/on/demandware.static/-/Sites-ahumada-master-catalog/default/dw8dbdd353/images/products/93545/93545.jpg?sw=1050&sh=1050&sm=fit",
       "fuente": "sfcc_en_vivo"
     },
